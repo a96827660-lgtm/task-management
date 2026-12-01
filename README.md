@@ -18,7 +18,7 @@ Full-stack вэб систем: **React + Vite + Redux Toolkit + React Router + 
 
 ## Суулгах, ажиллуулах
 
-### 1. Backenddf
+### 1. Backendfff
 
 ```bash
 cd backend
